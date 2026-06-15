@@ -1,0 +1,10 @@
+﻿Generating English version...
+  PNG: e:/论文工作/VMD-LSTM-Transformer_Architecture/VMD-LSTM-Transformer_Architecture_en_v4.png
+  PDF: e:/论文工作/VMD-LSTM-Transformer_Architecture/VMD-LSTM-Transformer_Architecture_en_v4.pdf
+Generating Chinese version...
+  PNG: e:/论文工作/VMD-LSTM-Transformer_Architecture/VMD-LSTM-Transformer_Architecture_cn_v4.png
+  PDF: e:/论文工作/VMD-LSTM-Transformer_Architecture/VMD-LSTM-Transformer_Architecture_cn_v4.pdf
+
+Done! All figures generated at 600 DPI.
+Use PDF format for LaTeX/SCI submission (vector graphics).
+Use PNG format for Word/PowerPoint.

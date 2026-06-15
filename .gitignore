@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temp files
+*.tmp
+*.bak
+
+# Large raw data (exclude Excel/ZIP, keep CSV)
+CALCE_Dataset/raw/
+CALCE_Dataset/*.zip
+NASA_Battery_Dataset/unpacked/
+NASA_Battery_Dataset/*.zip
